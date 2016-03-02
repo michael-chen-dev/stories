@@ -42,7 +42,7 @@ class UserFollowButton extends React.Component {
     $.ajax({
       url: `/relationships?followed_id=${this.props.followed_id}`,
       method: 'POST',
-      success: (data) => {
+      success: () => {
         this.setState({
           following: true
         });
@@ -54,7 +54,7 @@ class UserFollowButton extends React.Component {
     $.ajax({
       url: `/relationships?followed_id=${this.props.followed_id}`,
       method: 'DELETE',
-      success: (data) => {
+      success: () => {
         this.setState({
           following: false
         });
